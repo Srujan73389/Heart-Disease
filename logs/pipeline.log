@@ -1,0 +1,23 @@
+2026-05-19 13:23:31,545 - INFO - Directory ready: data\raw
+2026-05-19 13:23:31,546 - INFO - Directory ready: data\processed
+2026-05-19 13:23:31,547 - INFO - Directory ready: results
+2026-05-19 13:23:31,548 - INFO - Directory ready: plots
+2026-05-19 13:23:31,549 - INFO - Directory ready: logs
+2026-05-19 13:23:31,551 - INFO - Creating dummy dataset for demonstration since actual CSV is missing.
+2026-05-19 13:23:31,605 - INFO - Loaded data with shape: (300, 14)
+2026-05-19 13:23:31,614 - INFO - Missing values handled: {}
+2026-05-19 13:23:31,654 - INFO - Sample namedtuples: [PatientRecord(age=np.float64(0.7755102040816326), cholesterol=np.float64(0.5807860262008734), target=np.float64(0.0)), PatientRecord(age=np.float64(0.5714285714285714), cholesterol=np.float64(0.5109170305676856), target=np.float64(0.0))]
+2026-05-19 13:23:31,683 - INFO - Unique chest pain types using set comprehension: {0.0, 1.0, 0.6666666666666666, 0.3333333333333333}
+2026-05-19 13:23:32,075 - INFO - Model evaluation completed.
+2026-05-19 13:23:37,534 - INFO - All visualizations saved successfully.
+2026-05-19 13:25:46,140 - INFO - Directory ready: data\raw
+2026-05-19 13:25:46,141 - INFO - Directory ready: data\processed
+2026-05-19 13:25:46,142 - INFO - Directory ready: results
+2026-05-19 13:25:46,143 - INFO - Directory ready: plots
+2026-05-19 13:25:46,144 - INFO - Directory ready: logs
+2026-05-19 13:25:46,154 - INFO - Loaded data with shape: (300, 14)
+2026-05-19 13:25:46,161 - INFO - Missing values handled: {}
+2026-05-19 13:25:46,193 - INFO - Sample namedtuples: [PatientRecord(age=np.float64(0.7755102040816326), cholesterol=np.float64(0.5807860262008734), target=np.float64(0.0)), PatientRecord(age=np.float64(0.5714285714285714), cholesterol=np.float64(0.5109170305676856), target=np.float64(0.0))]
+2026-05-19 13:25:46,223 - INFO - Unique chest pain types using set comprehension: {0.0, 1.0, 0.6666666666666666, 0.3333333333333333}
+2026-05-19 13:25:46,681 - INFO - Model evaluation completed.
+2026-05-19 13:25:50,131 - INFO - All visualizations saved successfully.
